@@ -1,0 +1,21 @@
+{
+  "transactions": [
+    {
+      "title": "Salary",
+      "amount": "50000",
+      "type": "Income",
+      "category": "Work",
+      "date": "2026-10-03",
+      "id": "v54MLyyNR-o"
+    },
+    {
+      "title": "Home",
+      "amount": "10000",
+      "type": "Expense",
+      "category": "Other",
+      "date": "2026-10-03",
+      "id": "zEnpP-Tx3TU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
